@@ -2,7 +2,7 @@ let n = -10;
 let text = "";
 let x = 3.1234567890;
 
-text = x.toPrecision(3);
+text = Number(true);
 
 
 
