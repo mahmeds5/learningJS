@@ -1,8 +1,11 @@
-let n = -10;
+let a,b;
 let text = "";
 let x = 3.1234567890;
 
-text = Number(true);
+a = Number(new Date ("2026-11-19"));
+b = Number(new Date("2029-10-23"));
+text = a > b; 
+
 
 
 
