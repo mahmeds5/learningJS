@@ -1,6 +1,6 @@
-let x = 0;
-let text = "";
-let para = "";
+let x;
+let text;
+let para;
 
 
 //Create an Object
@@ -12,10 +12,22 @@ const suspect = {
     fullName: function () { 
         return this.firstName + " " + this.lastName + " ";
     },
-    statement: "Aw Man"    
+    statement: "Aw Man",
+    searchResults: {
+        wasSearched: true,  
+        rightPocket: "Phone",
+        leftPocket: "Wallet",
+        backPocket: "Gift Card",
+        elsewhere: "None",
+        totalFindings: function () {
+            if (this.wasSearched) return this.rightPocket + ", " + this.leftPocket + ", " + this.backPocket  + ", " + this.elsewhere; 
+            return "Subject Not Searched.";
+        }
+    }
 }
 
 //Create another Object
+// eslint-disable-next-line no-unused-vars
 const officer = {}; 
 
 //Create with the new keyword
@@ -32,21 +44,21 @@ const captain = new Object({
     }
 });
 
-text = suspect.firstName;
-x = suspect.age;
 
-text = captain["department"];
 
 text = suspect.fullName() + " was arrested by " + captain.fullName() + " who has a rank of " + captain.rank() + ". " + suspect.firstName + ' made the following statement: "' + suspect.statement + '."';
 captain.years = 10;
 captain.hobby = "football";
 delete captain.hobby; 
-para = ("firstName" in captain);
+
+x = suspect.wasSearched;
+para = suspect.totalFindings();
 
 
-document.getElementById("pane").innerHTML = x;
-document.getElementById("pane1").innerText = text;
-document.getElementById("pane2").innerText = para;
+
+document.getElementById("pane").innerHTML = "Pane One: " + x;
+document.getElementById("pane1").innerText = "Pane Two: " + text;
+document.getElementById("pane2").innerText = "Pane Three: " + para;
 
 
 
