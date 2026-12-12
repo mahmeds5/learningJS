@@ -6,7 +6,10 @@ const suspect = {
     firstName: "John",
     lastName: "Doe",
     age: 50,
-    eyeColor: "Blue"
+    eyeColor: "Blue",
+    fullName: function () { 
+        return this.firstName + " " + this.lastName + " ";
+    }
 }
 
 //Create another Object
@@ -24,6 +27,8 @@ text = suspect.firstName;
 x = suspect.age;
 
 text = captain["department"];
+
+text = suspect.fullName();
 
 
 document.getElementById("pane").innerHTML = x;
