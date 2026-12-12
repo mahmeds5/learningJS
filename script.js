@@ -1,24 +1,21 @@
-let a,b;
+let x = 20;
 let text = "";
-let x = 1;
 
-const cars = ["Civic", "Camry", "Accord"];
-
-
-function printSmth(prnt){
-    console.log("Car: " + prnt);
+function subtract() {
+    x = x - 10;
+    document.getElementById("pane").innerHTML = x;
 }
 
-function theLoop(a) {
-    for (let car of cars){
-        a(car);
-    }   
-}  
+setTimeout(subtract, 2000);
 
-document.getElementById("pane").innerText = Boolean(a < b);
-document.getElementById("pane1").innerText = x;
-document.getElementById("pane2").innerText = typeof(Number(true));
-//document.getElementById("pane3").innerHTML = evenText;
+
+
+
+
+document.getElementById("pane").innerHTML = x;
+document.getElementById("pane1").innerText = text;
+document.getElementById("pane2").innerText = typeof(text);
+
 
 
 
