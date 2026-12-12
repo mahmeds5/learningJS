@@ -23,6 +23,8 @@ const captain = new Object({
 text = suspect.firstName;
 x = suspect.age;
 
+text = captain["department"];
+
 
 document.getElementById("pane").innerHTML = x;
 document.getElementById("pane1").innerText = text;
