@@ -20,6 +20,9 @@ const captain = new Object({
     years: 20
 });
 
+text = suspect.firstName;
+x = suspect.age;
+
 
 document.getElementById("pane").innerHTML = x;
 document.getElementById("pane1").innerText = text;
