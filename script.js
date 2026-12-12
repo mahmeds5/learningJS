@@ -12,6 +12,13 @@ const suspect = {
 //Create another Object
 const officer = {}; 
 
+//Create with the new keyword
+const captain = new Object({
+    firstName: "General",
+    lastName: "Swartz",
+    department: "GSP",
+    years: 20
+});
 
 
 document.getElementById("pane").innerHTML = x;
