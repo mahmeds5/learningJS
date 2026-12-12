@@ -11,7 +11,8 @@ const suspect = {
     eyeColor: "Blue",
     fullName: function () { 
         return this.firstName + " " + this.lastName + " ";
-    }
+    },
+    statement: "Aw Man"    
 }
 
 //Create another Object
@@ -36,7 +37,7 @@ x = suspect.age;
 
 text = captain["department"];
 
-text = suspect.fullName() + " was arrested by " + captain.fullName() + " who has a rank of " + captain.rank();
+text = suspect.fullName() + " was arrested by " + captain.fullName() + " who has a rank of " + captain.rank() + ". " + suspect.firstName + ' made the following statement: "' + suspect.statement + '."';
 para = captain.rank();
 
 
