@@ -38,7 +38,8 @@ x = suspect.age;
 text = captain["department"];
 
 text = suspect.fullName() + " was arrested by " + captain.fullName() + " who has a rank of " + captain.rank() + ". " + suspect.firstName + ' made the following statement: "' + suspect.statement + '."';
-para = captain.rank();
+captain.years = 10;
+para = "Error: Captain has " + captain.years + " years.";
 
 
 document.getElementById("pane").innerHTML = x;
