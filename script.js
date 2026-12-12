@@ -40,6 +40,7 @@ text = captain["department"];
 text = suspect.fullName() + " was arrested by " + captain.fullName() + " who has a rank of " + captain.rank() + ". " + suspect.firstName + ' made the following statement: "' + suspect.statement + '."';
 captain.years = 10;
 captain.hobby = "football";
+delete captain.hobby; 
 para = "We want to add, the Captain likes " + captain.hobby;
 
 
