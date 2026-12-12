@@ -41,7 +41,7 @@ text = suspect.fullName() + " was arrested by " + captain.fullName() + " who has
 captain.years = 10;
 captain.hobby = "football";
 delete captain.hobby; 
-para = "We want to add, the Captain likes " + captain.hobby;
+para = ("firstName" in captain);
 
 
 document.getElementById("pane").innerHTML = x;
