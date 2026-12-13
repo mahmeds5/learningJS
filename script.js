@@ -14,7 +14,7 @@ const suspect = {
     },
     statement: "Aw Man",
     searchResults: {
-        wasSearched: true,  
+        wasSearched: false,  
         rightPocket: "Phone",
         leftPocket: "Wallet",
         backPocket: "Gift Card",
@@ -51,8 +51,8 @@ captain.years = 10;
 captain.hobby = "football";
 delete captain.hobby; 
 
-x = suspect.wasSearched;
-para = suspect.totalFindings();
+x = suspect.searchResults.wasSearched;
+para = suspect.searchResults.totalFindings();
 
 
 
