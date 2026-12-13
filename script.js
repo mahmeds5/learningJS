@@ -19,6 +19,13 @@ const suspect = {
         leftPocket: "Wallet",
         backPocket: "Gift Card",
         elsewhere: "None",
+        officersSearching: {
+            officerOne: {
+                name: "Deputy Don",
+                department: "FSP",
+            },
+            officerTwo: "Deputy Bob",
+        },
         totalFindings: function () {
             if (this.wasSearched) return this.rightPocket + ", " + this.leftPocket + ", " + this.backPocket  + ", " + this.elsewhere; 
             return "Subject Not Searched.";
@@ -51,13 +58,13 @@ captain.years = 10;
 captain.hobby = "football";
 delete captain.hobby; 
 
-x = suspect.searchResults.wasSearched;
+x = suspect.searchResults.officersSearching.officerOne.name;
 para = suspect.searchResults.totalFindings();
 
 
 
 document.getElementById("pane").innerHTML = "Pane One: " + x;
-document.getElementById("pane1").innerText = "Pane Two: " + text;
+document.getElementById("pane1").innerText = "Pane Two: " + suspect.fullName();
 document.getElementById("pane2").innerText = "Pane Three: " + para;
 
 
