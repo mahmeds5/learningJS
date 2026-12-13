@@ -1,8 +1,17 @@
-let x;
-let text;
-let para;
+let x = "";
+let text = "";
+let para = "";
 
+const jsMethods = {
+    textoTry: "Hello world",
+    moreText: "Bye World",
+    space: " ",
+    fullText: function () {
+        return (this.textoTry + this.space + this.moreText).toUpperCase();
+    }
+};
 
+text = jsMethods.fullText();
 
 
 
