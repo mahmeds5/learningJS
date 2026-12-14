@@ -2,16 +2,13 @@ let x = "";
 let text = "";
 let para = "";
 
-// eslint-disable-next-line no-unused-vars
-const user = {
-    firstName: "Jhon",
-    lastName: "Doe",
-    addy: "1234 JavaScript Lane",
-    phone: "123 456 789",
-    yearsWithService: 3
-};
 
-text = JSON.stringify(user);
+function User (first, last, age, grade){
+    this.firstName = first;
+    this.lastName = last;
+    this.age = age;
+    this.grade = grade;
+}
 
 
 
