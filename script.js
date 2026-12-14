@@ -9,6 +9,9 @@ function Car (body, color, hp, isRented){
     this.horsepower = hp;
     this.isRented = isRented;
     this.exists = true; 
+    this.returnInfo = function(){
+        return this.color + " " + this.body;
+    }
 
 }
 
@@ -18,8 +21,9 @@ const fordFreestar = new Car("Van", "White", 193, true);
 
 text = toyotaCamry.exists;
 toyotaCamry.exists = false;
-Car.prototype.accident = true;
+Car.prototype.accident;
 para = toyotaCamry.accident;
+x = toyotaCamry.returnInfo();
 
 
 document.getElementById("pane").innerHTML = "Pane One: " + x;
