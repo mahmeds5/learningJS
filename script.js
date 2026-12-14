@@ -19,6 +19,10 @@ const toyotaCamry = new Car("sedan", "green", 200, false);
 const hondaCRV = new Car("SUV", "Glacier", 160, false);
 const fordFreestar = new Car("Van", "White", 193, true);
 
+{
+    let test = 0;
+}
+
 text = toyotaCamry.exists;
 toyotaCamry.exists = false;
 Car.prototype.accident;
