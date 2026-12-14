@@ -2,23 +2,23 @@ let x = "";
 let text = "";
 let para = "";
 
-const jsMethods = {
-    textoTry: "Hello world",
-    moreText: "Bye World",
-    space: " ",
-    fullText: function () {
-        return (this.textoTry + this.space + this.moreText).toUpperCase();
-    }
+// eslint-disable-next-line no-unused-vars
+const user = {
+    firstName: "Jhon",
+    lastName: "Doe",
+    addy: "1234 JavaScript Lane",
+    phone: "123 456 789",
+    yearsWithService: 3
 };
 
-text = jsMethods.fullText();
+text = JSON.stringify(user);
 
 
 
 
 document.getElementById("pane").innerHTML = "Pane One: " + x;
-document.getElementById("pane1").innerText = "Pane Two: " + text;
-document.getElementById("pane2").innerText = "Pane Three: " + para;
+document.getElementById("pane1").innerHTML = "Pane Two: " + text;
+document.getElementById("pane2").innerHTML = "Pane Three: " + para;
 
 
 
