@@ -3,10 +3,8 @@ let text = "";
 let para = "";
 
 
-const oilChange = new Date();
-text = oilChange.toDateString();
-oilChange.setMonth(oilChange.getMonth() + 6);
-para = oilChange.toDateString();
+const date = new Date ("January 21, 2021 12:00:01");
+para = date.toDateString();
 
 
 document.getElementById("pane").innerHTML = "Pane One: " + x;
