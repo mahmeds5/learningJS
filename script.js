@@ -3,8 +3,8 @@ let text = "";
 let para = "";
 
 
-const date = new Date ("2026-12-15T07:52:00-06:00");
-para = date.toString();
+para = Date.parse("2025-10-10");
+
 
 
 document.getElementById("pane").innerHTML = "Pane One: " + x;
