@@ -3,14 +3,11 @@ let text = "";
 let para = "";
 
 
-const time = new Date();
-let currentTime = time.getUTCHours();
-let offset = time.getTimezoneOffset() / 60;
-let calculatedTime = currentTime - offset; 
+const nextRepair = new Date("2025/12/15");
+nextRepair.setDate(nextRepair.getDate() + 5)/31536000000;
+para = nextRepair.toDateString();
 
- x = currentTime;
- text = offset;
- para = calculatedTime;
+
 
 
 document.getElementById("pane").innerHTML = "Pane One: " + x;
