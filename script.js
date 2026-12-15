@@ -9,7 +9,7 @@ const hour = min * 60;
 const day = hour * 24;
 const year = day * 365;
 
-const currentYear = 1970 + Math.round(ms / year); 
+const currentYear = 1970 + ms / year; 
 para = currentYear;
 
 
