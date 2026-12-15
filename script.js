@@ -3,9 +3,14 @@ let text = "";
 let para = "";
 
 
-const myArray = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100];
+const myArray = [10,20,30,40,50];
 console.log(JSON.stringify(myArray));
-
+console.log(myArray.length);
+console.log(myArray.sort(function (a,b) {
+    return a - b;
+}));
+console.log(myArray[1]);
+console.log(myArray[2] + myArray[1]);
 
 
 {
