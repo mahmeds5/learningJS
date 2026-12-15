@@ -3,14 +3,14 @@ let text = "";
 let para = "";
 
 
-let ms = Date.now();
-const min = 1000 * 60;
-const hour = min * 60;
-const day = hour * 24;
-const year = day * 365;
+const time = new Date();
+let currentTime = time.getUTCHours();
+let offset = time.getTimezoneOffset() / 60;
+let calculatedTime = currentTime - offset; 
 
-const currentYear = 1970 + ms / year; 
-para = currentYear;
+ x = currentTime;
+ text = offset;
+ para = calculatedTime;
 
 
 document.getElementById("pane").innerHTML = "Pane One: " + x;
