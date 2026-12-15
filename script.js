@@ -3,7 +3,7 @@ let text = "";
 let para = "";
 
 
-const date = new Date ("2026-12-15");
+const date = new Date ("2026-12-15T07:52:00-06:00");
 para = date.toString();
 
 
