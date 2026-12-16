@@ -5,9 +5,8 @@ let para = "";
 
 const inital = [1,2,3,4,5];
 console.log(inital);
-inital.push(0);
+inital[inital.length] = 10;
 console.log(inital);
-
 
 {
 document.getElementById("pane").innerHTML = "Pane One: " + x;
