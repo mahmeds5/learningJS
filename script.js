@@ -3,10 +3,14 @@ let text = "";
 let para = "";
 
 
-const inital = [1,2,3,4,5];
-console.log(inital);
-inital[inital.length] = 10;
-console.log(inital);
+const myObj = {
+    val1: 10,
+    val2: 2,
+    val3: 3
+}
+
+const arr = [myObj.val1, myObj.val2, myObj.val3];
+console.log(arr);
 
 {
 document.getElementById("pane").innerHTML = "Pane One: " + x;
