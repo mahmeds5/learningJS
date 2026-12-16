@@ -3,15 +3,10 @@ let text = "";
 let para = "";
 
 
-const myArray = [10,20,30,40,50];
-
-myArray.forEach(addTwo);
-console.log(myArray);
-
-//VIA - Value, Index, Array
-function addTwo (v, i, a) {
-    a[i] = v + 2;
-}
+const inital = [1,2,3,4,5];
+console.log(inital);
+inital.push(0);
+console.log(inital);
 
 
 {
