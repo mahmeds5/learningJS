@@ -4,11 +4,14 @@ let para = "";
 
 
 const myArray = [10,20,30,40,50];
-console.log(myArray.toString());
-for (let i = 0; i < myArray.length; i++){
-    myArray[i] = myArray[i]+ 2; 
+
+myArray.forEach(addTwo);
+console.log(myArray);
+
+//VIA - Value, Index, Array
+function addTwo (v, i, a) {
+    a[i] = v + 2;
 }
-console.log(myArray.toString());
 
 
 {
