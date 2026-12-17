@@ -11,13 +11,9 @@ const myObj = {
 
 
 
-const a1 = [1,2,3,4,5];
-const a2 = [10,20,30,40,50];
-const aTotal = a1.concat(a2)
-aTotal.sort(function (a,b){
-    return a - b;
-});
-console.log(aTotal);
+const a1 = [3,10,17];
+a1.copyWithin(0, 1, 3);
+console.log(a1);
 
 
 
