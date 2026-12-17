@@ -11,9 +11,9 @@ const myObj = {
 
 
 
-const a1 = [3,10,17];
-a1.copyWithin(0, 1, 3);
+const a1 = [[1,2],[5,6],[8,9]];
 console.log(a1);
+console.log(a1[1][1]);
 
 
 
