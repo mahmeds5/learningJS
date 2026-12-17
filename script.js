@@ -12,8 +12,10 @@ const myObj = {
 
 
 const a1 = [[1,2],[5,6],[8,9]];
+const a2 = a1.flat();
 console.log(a1);
-console.log(a1[1][1]);
+console.log(a2);
+
 
 
 
