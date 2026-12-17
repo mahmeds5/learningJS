@@ -11,10 +11,15 @@ const myObj = {
 
 
 
-const a1 = [[1,2],[5,6],[8,9]];
-const a2 = a1.flat();
-console.log(a1);
+const a1 = [1,2,3];
+const a2 = a1.flatMap(function doubleNum (x){
+    return [x, x*2];
+});
+
+
+
 console.log(a2);
+
 
 
 
