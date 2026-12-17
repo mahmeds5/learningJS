@@ -9,7 +9,10 @@ const myObj = {
     val3: 3
 }
 
-const arr = [myObj.val1, myObj.val2, myObj.val3];
+
+
+const arr = new Array(1,2,3,4,5,5,6,7);
+
 console.log(arr);
 
 {
