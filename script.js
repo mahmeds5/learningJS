@@ -11,12 +11,25 @@ const myObj = {
 
 
 
-const arr = new Array(1,2,3,4,5,5,6,7);
+const obj = {
+    name: "John",
+    age: 40,
+    cars: [
+        {name: "bmw", miles: 100000},
+        {name: "honda", miles: 25000},
+        {name: "toyota", mies: 87000}
+    ]
+}
 
-console.log(arr);
-console.log(Array.isArray(arr));
-console.log(arr instanceof Array);
+const arr = [
+    {number: 1, bool: true},
+    {number: 10, bool: true}
+]
 
+console.log(obj.cars[1].name); //should print honda
+console.log(arr[0].bool);
+arr[0].bool = false;
+console.log(arr[0].bool);
 {
 document.getElementById("pane").innerHTML = "Pane One: " + x;
 document.getElementById("pane1").innerHTML = "Pane Two: " + text;
