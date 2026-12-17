@@ -14,6 +14,7 @@ const myObj = {
 const arr = new Array(1,2,3,4,5,5,6,7);
 
 console.log(arr);
+console.log(Array.isArray(arr));
 
 {
 document.getElementById("pane").innerHTML = "Pane One: " + x;
