@@ -4,9 +4,9 @@ let para = "";
 
 
 const arr = [1,2,3,4,5];
-const spliced = arr.toSpliced(0,0,"Numbers");
+const sliced = arr.slice(0);
 console.log(arr);
-console.log(spliced);
+console.log(sliced);
 
 
 
