@@ -2,12 +2,17 @@ let x = "";
 let text = "";
 let para = "";
 
+function upper (s) {
+    return s.toUpperCase();
+}
 
-const students = ["Tim", "Bob", "Jeff", "Willy"];
-
-let student = "tim";
-const num = students.indexOf(student);
-if(num == -1) console.log(student + " is not present in given parameters."); else console.log(student + " ==> Index " + num + " ||  Position: " + (num + 1));
+const inputArray = ["Tim", "Bob", "Jeff", "Willy"]; 
+const studentsArray = inputArray.map(upper);
+let input = "tim";
+let student = input.toUpperCase();
+const num = studentsArray.indexOf(student);
+if(num == -1) console.log(inputArray[num] + " is not present in given parameters."); else console.log(inputArray[num] + " ==> Index " + num + " ||  Position: " + (num + 1));
+console.log(studentsArray);
 console.log(num);
 
 
