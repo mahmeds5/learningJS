@@ -4,7 +4,7 @@ let para = "";
 
 
 const arr = [1,2,3,4,5];
-const sliced = arr.slice(0);
+const sliced = arr.slice(0,3);
 console.log(arr);
 console.log(sliced);
 
