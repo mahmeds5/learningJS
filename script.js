@@ -5,7 +5,7 @@ let para = "";
 
 const arr = [1,2,3,4,5];
 console.log(arr);
-console.log(arr.splice(1,3));
+arr.splice(0,1);
 console.log(arr);
 
 
