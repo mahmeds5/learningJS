@@ -3,10 +3,12 @@ let text = "";
 let para = "";
 
 
-const arr = [1,2,3,4,5];
-const sliced = arr.slice(0,3);
-console.log(arr);
-console.log(sliced);
+const students = ["Tim", "Bob", "Jeff", "Willy"];
+
+let student = "tim";
+const num = students.indexOf(student);
+if(num == -1) console.log(student + " is not present in given parameters."); else console.log(student + " ==> Index " + num + " ||  Position: " + (num + 1));
+console.log(num);
 
 
 
